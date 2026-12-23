@@ -24,8 +24,8 @@ importers:
         specifier: ^3.2.1
         version: 3.2.1(undici@8.12.4)
       '@slack/web-api':
-        specifier: ^8.6.0
-        version: 8.6.0
+        specifier: ^8.10.0
+        version: 8.10.0
       better-sqlite3:
         specifier: ^13.2.0
         version: 13.2.0
@@ -969,20 +969,12 @@ packages:
     peerDependencies:
       undici: ^7.0.0 || ^8.0.0
 
-  '@slack/types@3.3.1':
-    resolution: {integrity: sha512-F4JJd1SY5Nro1O6O4izMrBv0/IOpr+a8GGewr23tnP8zO1t9mWFLBjpNPv6nxuxhhw4JVRM9CPltBnLkZj7Ucw==}
-    engines: {node: '>= 20', npm: '>=9.6.4'}
-
   '@slack/types@3.6.0':
     resolution: {integrity: sha512-6It3maxpJFEwTyAJV8JN1ndz8egTo/p94+GnMvUB6v1g3oA872TUUDzyHg9u277F2819szodSpmXpNHeOYmwsA==}
     engines: {node: '>= 20', npm: '>=9.6.4'}
 
   '@slack/web-api@8.10.0':
     resolution: {integrity: sha512-MuLiYxql02pbyaT60/DQVAklY/TMh9vifprFzTeWkv2gDqoECEzkf1FvWRIDqcPFUU8TyHeQgZyglnxrpBp6QA==}
-    engines: {node: '>= 20', npm: '>=9.6.4'}
-
-  '@slack/web-api@8.6.0':
-    resolution: {integrity: sha512-D4s7vNgU2bT28+GM64cYkDIAWYxsArxQlZZVhQr38fuzVPBCFIc0XhjkH3qcakOnpj+fjtDKGcMMDoIUOIiNJQ==}
     engines: {node: '>= 20', npm: '>=9.6.4'}
 
   '@smithy/core@3.34.1':
@@ -3115,25 +3107,12 @@ snapshots:
       eventemitter3: 5.0.4
       undici: 8.12.4
 
-  '@slack/types@3.3.1': {}
-
   '@slack/types@3.6.0': {}
 
   '@slack/web-api@8.10.0':
     dependencies:
       '@slack/logger': 5.0.0
       '@slack/types': 3.6.0
-      '@types/node': 26.6.6
-      '@types/retry': 0.12.5
-      eventemitter3: 5.0.4
-      p-queue: 6.6.2
-      p-retry: 4.6.2
-      retry: 0.13.1
-
-  '@slack/web-api@8.6.0':
-    dependencies:
-      '@slack/logger': 5.0.0
-      '@slack/types': 3.3.1
       '@types/node': 26.6.6
       '@types/retry': 0.12.5
       eventemitter3: 5.0.4
