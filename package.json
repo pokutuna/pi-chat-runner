@@ -45,7 +45,7 @@
     "@slack/socket-mode": "^3.2.0",
     "@slack/web-api": "^8.6.0",
     "better-sqlite3": "^13.2.0",
-    "hono": "^4.13.23",
+    "hono": "^4.13.26",
     "ink": "^7.1.1",
     "pino": "^10.4.0",
     "pino-pretty": "^13.2.0",
